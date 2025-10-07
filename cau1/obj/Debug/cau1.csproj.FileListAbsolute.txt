@@ -1,0 +1,8 @@
+C:\LAB_IT008\LAB1\cau1\bin\Debug\cau1.exe.config
+C:\LAB_IT008\LAB1\cau1\bin\Debug\cau1.exe
+C:\LAB_IT008\LAB1\cau1\bin\Debug\cau1.pdb
+C:\LAB_IT008\LAB1\cau1\obj\Debug\cau1.csproj.AssemblyReference.cache
+C:\LAB_IT008\LAB1\cau1\obj\Debug\cau1.csproj.CoreCompileInputs.cache
+C:\LAB_IT008\LAB1\cau1\obj\Debug\cau1.exe
+C:\LAB_IT008\LAB1\cau1\obj\Debug\cau1.pdb
+C:\LAB_IT008\LAB1\cau1\obj\Debug\cau1.exe.config
