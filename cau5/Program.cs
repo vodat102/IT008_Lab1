@@ -75,7 +75,7 @@ namespace cau5
             Console.Write("Nhap ngay: ");
             ngay = Console.ReadLine();
             int day, month, year;
-            while (!int.TryParse(ngay, out day))
+            while (!int.TryParse(ngay, out day) || day < 1 || day > 31)
             {
                 Console.Write("Ngay nhap vao khong hop le. Vui long nhap lai ngay:");
                 ngay = Console.ReadLine();
@@ -83,7 +83,7 @@ namespace cau5
 
             Console.Write("Nhap thang: ");
             thang = Console.ReadLine();
-            while (!int.TryParse(thang, out month))
+            while (!int.TryParse(thang, out month) || month < 1 || month > 12)
             {
                 Console.Write("Thang nhap vao khong hop le. Vui long nhap lai thang:");
                 thang = Console.ReadLine();
@@ -91,7 +91,7 @@ namespace cau5
 
             Console.Write("Nhap nam: ");
             nam = Console.ReadLine();
-            while (!int.TryParse(nam, out year))
+            while (!int.TryParse(nam, out year) || year < 0)
             {
                 Console.Write("Nam nhap vao khong hop le. Vui long nhap lai nam:");
                 nam = Console.ReadLine();
