@@ -40,7 +40,7 @@ namespace cau4
             Console.Write("Nhap thang: ");
             thang = Console.ReadLine();
             int month;
-            while (!int.TryParse(thang, out month))
+            while (!int.TryParse(thang, out month) || month < 1 || month > 12)
             {
                 Console.WriteLine("Dau vao chua hop le. Vui long nhap lai.");
                 Console.Write("Nhap lai thang: ");
@@ -49,7 +49,7 @@ namespace cau4
             Console.Write("Nhap nam: ");
             nam = Console.ReadLine();
             int year;
-            while (!int.TryParse(nam, out year))
+            while (!int.TryParse(nam, out year) || year < 0)
             {
                 Console.WriteLine("Dau vao chua hop le. Vui long nhap lai.");
                 Console.Write("Nhap lai nam: ");
